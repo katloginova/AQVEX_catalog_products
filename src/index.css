@@ -1,0 +1,17 @@
+@import './styles/fonts.css';
+@import "tailwindcss";
+
+body{
+    font-family: 'Klein', sans-serif;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3% 5%;
+}
+
+.app .logo{
+    width: 20%;
+}

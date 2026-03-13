@@ -1,0 +1,11 @@
+@font-face {
+    font-family: "Klein";
+    src: url("../assets/fonts/KleinText-Regular.otf") format("otf");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "Klein";
+    src: url("../assets/fonts/KleinText-Medium.otf") format("opentype");
+    font-weight: 500;
+}
